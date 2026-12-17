@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Уведомления — Short Polling</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: "Times New Roman", serif; background: #f3f5f1; color: #23392d; margin: 0; }
+    header { background: #254c3c; color: white; padding: 18px 24px; }
+    main { max-width: 760px; margin: 28px auto; padding: 0 16px; }
+    section { background: white; border: 1px solid #d5e0d9; border-radius: 12px; padding: 24px; }
+    h1 { margin-top: 0; } li { padding: 12px; border-bottom: 1px solid #d5e0d9; }
+    ul { padding-left: 24px; } .controls { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    button, select { font: inherit; padding: 8px 12px; border: 1px solid #567967; border-radius: 6px; background: white; color: #23392d; }
+    #pause { background: #254c3c; color: white; }
+    #status { font-weight: bold; } .metrics { display: flex; flex-wrap: wrap; gap: 20px; }
+  </style>
+  <script src="poll.js" defer></script>
+</head>
+<body>
+  <header>Тропы и озёра</header>
+  <main>
+    <section>
+      <h1>Уведомления</h1>
+      <p id="status" role="status">Ожидание</p>
+      <ul id="events"></ul>
+      <div class="metrics">
+        <p>Запросов: <strong id="counter">0</strong></p>
+        <p>Время сервера: <span id="server-time">—</span></p>
+      </div>
+      <div class="controls">
+        <label for="interval">Интервал:</label>
+        <select id="interval">
+          <option value="3000">3 секунды</option>
+          <option value="1000">1 секунда</option>
+        </select>
+        <button id="pause" type="button">Пауза</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
