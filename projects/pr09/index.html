@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тропы и озёра — WebSocket</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f1;color:#23392d;font:18px "Times New Roman",serif}
+header{background:#254c3c;color:white;padding:18px 24px}main{max-width:760px;margin:28px auto;padding:0 16px}
+section{background:white;border:1px solid #d5e0d9;border-radius:12px;padding:24px}
+h1{margin-top:0}ul{padding-left:24px;min-height:100px}li{padding:10px;border-bottom:1px solid #d5e0d9;overflow-wrap:anywhere}
+label{display:block;margin-bottom:8px}form{display:flex;flex-wrap:wrap;gap:8px}input{flex:1;min-width:180px}input,button{font:inherit;padding:9px 12px;border:1px solid #567967;border-radius:6px}
+button{color:white;background:#254c3c;cursor:pointer}button:disabled{opacity:.55}#status{font-weight:bold}small{display:block;color:#54695d}
+</style>
+<script src="chat.js" defer></script>
+</head>
+<body><header>Тропы и озёра</header><main><section>
+<h1>Обмен сообщениями — WebSocket</h1>
+<p id="status" role="status">Подключение…</p>
+<button type="button" id="toggle">Отключиться</button>
+<ul id="messages" aria-live="polite"></ul>
+<label for="message">Новое сообщение</label>
+<form id="form"><input id="message" maxlength="300" required placeholder="Введите сообщение"><button id="send" disabled>Отправить</button></form>
+<p id="error" role="status"></p><small>Откройте страницу в двух вкладках для проверки обмена сообщениями.</small>
+</section></main></body></html>
