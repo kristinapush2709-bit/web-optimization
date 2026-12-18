@@ -11,6 +11,7 @@
 | 4 | Мобильная оптимизация | [проект](projects/pr03-04) | [Открыть сайт](https://kristinapush2709-bit.github.io/web-optimization/projects/pr03-04/) |
 | 5 | Сниппеты, SEO-теги и семантическая разметка | [проект](projects/pr05) | [Открыть сайт](https://kristinapush2709-bit.github.io/web-optimization/projects/pr05/) |
 | 6 | Short Polling | [проект](projects/pr06) | Локальный PHP-сервер |
+| 7 | Long Polling | [проект](projects/pr07) | Локальный PHP-сервер |
 
 ## Практические работы
 
