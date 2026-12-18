@@ -1,0 +1,49 @@
+ServerRoot "@ROOT@"
+ServerName localhost
+Listen 127.0.0.1:@PORT@
+PidFile "@RUN@/apache.pid"
+ErrorLog "@RUN@/error.log"
+LogLevel warn
+
+LoadModule mpm_prefork_module "@MODULES@/mod_mpm_prefork.so"
+LoadModule authz_core_module "@MODULES@/mod_authz_core.so"
+LoadModule authz_host_module "@MODULES@/mod_authz_host.so"
+LoadModule dir_module "@MODULES@/mod_dir.so"
+LoadModule mime_module "@MODULES@/mod_mime.so"
+LoadModule alias_module "@MODULES@/mod_alias.so"
+LoadModule rewrite_module "@MODULES@/mod_rewrite.so"
+LoadModule userdir_module "@MODULES@/mod_userdir.so"
+
+User @USER@
+Group @GROUP@
+TypesConfig /etc/mime.types
+DirectoryIndex index.html
+<Directory />
+    AllowOverride None
+    Require all denied
+</Directory>
+UserDir "@ROOT@/users/*/public_html"
+<Directory "@ROOT@/users/*/public_html">
+    Options -Indexes
+    AllowOverride None
+    Require all granted
+</Directory>
+
+<VirtualHost 127.0.0.1:@PORT@>
+    ServerName localhost
+    DocumentRoot "@ROOT@/default"
+    <Directory "@ROOT@/default">
+        Options -Indexes
+        AllowOverride None
+        Require all granted
+    </Directory>
+</VirtualHost>
+<VirtualHost 127.0.0.1:@PORT@>
+    ServerName legacy.local
+    DocumentRoot "@ROOT@/legacy"
+    <Directory "@ROOT@/legacy">
+        Options -Indexes +FollowSymLinks
+        AllowOverride FileInfo
+        Require all granted
+    </Directory>
+</VirtualHost>
