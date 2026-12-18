@@ -38,3 +38,8 @@ footer { border-top: 1px solid #d5e0d9; margin-top: 24px; }
   body { font-size: 20px; }
   .wrap { max-width: 2000px; padding: 40px; }
 }
+
+.analytics-settings{font:inherit;color:inherit;background:transparent;border:0;text-decoration:underline;cursor:pointer;margin-left:12px}
+.analytics-notice{position:fixed;bottom:16px;left:16px;right:16px;max-width:680px;margin:auto;padding:16px 18px;background:#fff;border:1px solid #bac9bd;border-radius:10px;box-shadow:0 6px 24px #24372d30;color:#18382c;z-index:1000;font-size:15px;line-height:1.45}
+.analytics-notice p{margin:0 0 12px}.analytics-notice .analytics-actions{display:flex;flex-wrap:wrap;gap:8px}.analytics-notice button{font:inherit;border:1px solid #315e49;border-radius:6px;padding:8px 14px;cursor:pointer;background:#fff;color:#234635}.analytics-notice button:first-child{background:#234635;color:#fff}
+.analytics-notice[hidden]{display:none}
