@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kristinapush2709-bit.github.io/web-optimization/projects/lab06/sitemap.xml
