@@ -13,6 +13,8 @@
 | 6 | Short Polling | [проект](projects/pr06) | Локальный PHP-сервер |
 | 7 | Long Polling | [проект](projects/pr07) | Локальный PHP-сервер |
 | 8 | Server-Sent Events (SSE) | [проект](projects/pr08) | Локальный PHP-сервер |
+| 9 | WebSocket | [проект](projects/pr09) | Локальный Python-сервер |
+| 10 | Apache Web Server | [проект](projects/pr10) | Локальный Apache |
 
 ## Практические работы
 
@@ -22,4 +24,4 @@
 
 [Раздел отчётов по лабораторным работам](Лабораторные%20работы/)
 
-Статические проекты размещаются на GitHub Pages; проекты на PHP запускаются локально. Фотография горного озера: James Wheeler, [Wikimedia Commons (CC0)](https://commons.wikimedia.org/wiki/File:Pexels-james-wheeler-417074.jpg).
+Статические проекты размещаются на GitHub Pages; серверные проекты запускаются локально. Фотография горного озера: James Wheeler, [Wikimedia Commons (CC0)](https://commons.wikimedia.org/wiki/File:Pexels-james-wheeler-417074.jpg).
