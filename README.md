@@ -25,3 +25,4 @@
 [Раздел отчётов по лабораторным работам](Лабораторные%20работы/)
 
 Фотография горного озера: James Wheeler, [Wikimedia Commons (CC0)](https://commons.wikimedia.org/wiki/File:Pexels-james-wheeler-417074.jpg).
+
